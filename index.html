@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Panipuri: 7 days to 1 lakh</title>
+<meta name="claude:search" content="A 3D first-person street food cooking and money management game. You run a panipuri cart in India: crack puris, fill them, dip them in flavoured pani and serve one by one while family calls, dogs, hygiene and stock costs compete for attention. Fifty life-goal levels, plus rush and free modes. Similar to restaurant and time management games.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&display=swap">
+<link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports":{"three":"./vendor/three.module.js"}}</script>
+</head>
+<body>
+<main id="app">
+  <header id="bar" hidden>
+    <div class="cash"><b id="cash">₹0</b><span id="goalname"></span></div>
+    <div class="goal"><i id="goalfill"></i><span id="goaltxt"></span></div>
+    <div class="clock"><span id="dayname"></span><b id="clock"></b></div>
+    <button id="helpbtn">Help</button><button id="mutebtn">Sound on</button><button id="pausebtn">Pause</button>
+  </header>
+  <section id="stage">
+    <canvas id="view"></canvas>
+    <div id="labels" aria-hidden="true"></div>
+    <div id="cards"></div>
+    <div id="stats" hidden><div>Hygiene<i><u id="hyg"></u></i></div><div>Regulars<i><u id="reg"></u></i></div><div id="stock"></div></div>
+    <p id="hint" role="status" hidden></p>
+    <div id="meter" hidden><i id="mzone"></i><i id="mbest"></i><u id="mfill"></u></div>
+    <div id="film" aria-live="polite" hidden><p></p></div>
+    <div id="pop" aria-live="polite"></div>
+    <button id="dogbtn" hidden>Give the dog a biscuit</button>
+    <aside id="phone" hidden></aside>
+    <aside id="payment" hidden></aside>
+  </section>
+  <section id="sheet"><div id="page"><h1>Panipuri</h1><p>Setting up the cart…</p></div></section>
+</main>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
